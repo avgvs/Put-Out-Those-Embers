@@ -1,0 +1,63 @@
+[font=bebas_neuebook][size=6]Features[/size][/font]
+[list]
+[*][font=sans-serif]Embers go cold a few days after you leave the area.[/font][/*]
+[*][font=sans-serif]Covers the burnt ruins of Helgen and the Hall of the Vigilant, the same burnt wood and rubble elsewhere, and the fire craters of Solstheim.[/font][/*]
+[*][font=sans-serif]The glow, the flames, the smoke and the sound of the craters all go. The charred wood and the rocks stay.[/font][/*]
+[*][font=sans-serif]You choose how many days it takes.[/font][/*]
+[*][font=sans-serif]Can be installed at any point during your playthrough.[/font][/*]
+[*][font=sans-serif]No .esp plugin, no scripts and no edits to the world.[/font][/*]
+[/list]
+[font=bebas_neuebook][size=6]Description[/size][/font]
+
+Alduin burned Helgen down on the day you were supposed to lose your head. You can become Archmage, end a civil war and raise a family, and when you come back, the wood is still glowing as if he had just left.
+
+This simple SKSE plugin lets the fire finally die. Once you have been away from a burnt place for 3 days, you'll come back to find it cold and dark.
+
+[center][img]https://i.imgur.com/yZc9RVY.gif[/img]
+[i]The Hall of the Vigilant, on the first visit and a few days later.[/i][/center]
+
+The days are counted from the moment you leave, and each place has its own count. Embers never go out in front of you: they burn for as long as you stay, and only a place you come back to can have gone cold. Once cold, it stays cold.
+
+On Solstheim, the same happens to the smouldering craters near Tel Mithryn, along with the burning logs, branches and debris around them.
+
+[center][img]https://i.imgur.com/H0fVJsP.gif[/img]
+[i]A crater on Solstheim. The red glow that stays is a heart stone.[/i]
+
+[img]https://i.imgur.com/brywfcS.gif[/img]
+[i]Helgen.[/i]
+
+[img]https://i.imgur.com/QFdVesv.gif[/img]
+[i]A burnt farm in the Rift.[/i][/center]
+
+Campfires, torches and hearths are left alone, along with the burnt wood inside them, since someone is looking after those. Heart stones keep their glow too.
+
+[font=bebas_neuebook][size=6]Settings[/size][/font]
+
+The settings are in [b]Data\SKSE\Plugins\PutOutThoseEmbers.ini[/b] (in MO2, right-click the mod > Open in Explorer). The game reads the file when it starts, so restart the game after you change it.
+
+[list]
+[*][b]fDaysUntilCold[/b] (default [b]3.0[/b]): How many game days you have to be away before a place goes cold. Decimals work. Set it to 0 and embers are always cold.[/*]
+[*][b]sModels[/b]: What goes cold, by the path of its model or part of it, separated by commas. You can add embers from other mods here.[/*]
+[*][b]sSounds[/b]: Fire sounds and thin chimney smoke that go out along with their place, written as Plugin|FormID and separated by commas.[/*]
+[*][b]sSmoke[/b]: Smoke that goes out with its place, such as the smoke over the Hall of the Vigilant, written as Plugin|FormID and separated by commas.[/*]
+[*][b]sKeepLit[/b]: Embers that never go cold, such as the burnt wood in lit fireplaces, written as Plugin|FormID and separated by commas.[/*]
+[*][b]iSwitchKey[/b] (default [b]0[/b], off): A key that switches everything around you between burning and cold, for screenshots. Use a keyboard scan code, such as 207 for End.[/*]
+[*][b]bLog[/b] (default [b]1[/b]): Writes every place that burns or goes cold to [b]Documents\My Games\Skyrim Special Edition\SKSE\PutOutThoseEmbers.log[/b], handy for bug reports.[/*]
+[/list]
+[font=bebas_neuebook][size=6]Compatibility[/size][/font]
+[list]
+[*]Nothing in the world is edited, so there are no conflicts with mods that change Helgen or Solstheim.[/*]
+[*]If another mod places the game's own burnt wood and rubble somewhere, that goes cold too.[/*]
+[*]On an existing save, the count for each place starts the first time you visit it with the mod installed.[/*]
+[*]If you uninstall it, everything burns again as before, and nothing is left behind in the world.[/*]
+[/list]
+[font=bebas_neuebook][size=6]Requirements[/size][/font]
+[list]
+[*][url=https://skse.silverlock.org/]SKSE[/url][/*]
+[*][url=https://www.nexusmods.com/skyrimspecialedition/mods/32444]Address Library for SKSE Plugins[/url][/*]
+[/list]
+[font=bebas_neuebook][size=6]Installation[/size][/font]
+
+Simply install it with your mod manager.
+
+Enjoy!
