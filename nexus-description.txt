@@ -48,6 +48,7 @@ The settings are in [b]Data\SKSE\Plugins\PutOutThoseEmbers.ini[/b] (in MO2, righ
 [list]
 [*]Nothing in the world is edited, so there are no conflicts with mods that change Helgen or Solstheim.[/*]
 [*]If another mod places the game's own burnt wood and rubble somewhere, that goes cold too.[/*]
+[*]Compatible with [url=https://www.nexusmods.com/skyrimspecialedition/mods/141576]Put Out The Fires[/url], no patch needed. The Solstheim craters it lets you put out by hand also go cold on their own.[/*]
 [*]On an existing save, the count for each place starts the first time you visit it with the mod installed.[/*]
 [*]If you uninstall it, everything burns again as before, and nothing is left behind in the world.[/*]
 [/list]
@@ -59,5 +60,7 @@ The settings are in [b]Data\SKSE\Plugins\PutOutThoseEmbers.ini[/b] (in MO2, righ
 [font=bebas_neuebook][size=6]Installation[/size][/font]
 
 Simply install it with your mod manager.
+
+The source code is on [url=https://github.com/avgvs/Put-Out-Those-Embers]GitHub[/url].
 
 Enjoy!
