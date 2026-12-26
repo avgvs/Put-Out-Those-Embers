@@ -2,6 +2,8 @@
 
 An SKSE plugin for Skyrim SE/AE. The embers of burnt places no longer burn forever: stay away for 3 days, and you come back to find them cold and dark.
 
+Download: [Nexus Mods](https://www.nexusmods.com/skyrimspecialedition/mods/205283)
+
 - No ESP, no scripts, no edits to the world.
 - Covers the burnt wood and rubble of Helgen, the Hall of the Vigilant and other ruins, and the fire craters of Solstheim with the burning logs, branches and debris around them.
 - The glow, the flames, the smoke and the sound of the craters go. The charred wood and the rocks stay.
