@@ -23,7 +23,7 @@
 #include <Windows.h>
 
 SKSEPluginInfo(
-	.Version = REL::Version{ 1, 0, 0, 0 },
+	.Version = REL::Version{ 1, 0, 1, 0 },
 	.Name = "PutOutThoseEmbers",
 	.Author = "A.V.G.V.S",
 	.RuntimeCompatibility = SKSE::VersionIndependence::AddressLibrary);
@@ -493,15 +493,39 @@ namespace
 		}
 	};
 
+	// Not TES::ForEachReference: it reads TES::worldSpace where Skyrim 1.5.97 has it. On 1.6 that is 8 bytes further, and
+	// what it finds there instead crashes the game. The cells come before that point and are in the same place on both.
 	void ForEachLoadedEmber(const std::function<void(RE::TESObjectREFR*)>& a_function)
 	{
-		if (const auto tes = RE::TES::GetSingleton()) {
-			tes->ForEachReference([&](RE::TESObjectREFR* a_ref) {
+		const auto tes = RE::TES::GetSingleton();
+		if (!tes) {
+			return;
+		}
+		const auto visit = [&](const RE::TESObjectCELL* a_cell) {
+			a_cell->ForEachReference([&](RE::TESObjectREFR* a_ref) {
 				if (IsEmber(a_ref) || IsFireSound(a_ref)) {
 					a_function(a_ref);
 				}
 				return RE::BSContainer::ForEachResult::kContinue;
 			});
+		};
+		if (tes->interiorCell) {
+			visit(tes->interiorCell);
+			return;
+		}
+		const auto length = tes->gridCells ? tes->gridCells->length : 0;
+		for (std::uint32_t x = 0; x < length; ++x) {
+			for (std::uint32_t y = 0; y < length; ++y) {
+				if (const auto cell = tes->gridCells->GetCell(x, y); cell && cell->IsAttached()) {
+					visit(cell);
+				}
+			}
+		}
+		// Persistent objects are kept in a cell of the world itself
+		const auto player = RE::PlayerCharacter::GetSingleton();
+		const auto world = player ? player->GetWorldspace() : nullptr;
+		if (const auto cell = world ? world->GetSkyCell() : nullptr) {
+			visit(cell);
 		}
 	}
 
