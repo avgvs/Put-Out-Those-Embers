@@ -21,13 +21,13 @@ The days are counted from the moment you leave, and each place has its own count
 On Solstheim, the same happens to the smouldering craters near Tel Mithryn, along with the burning logs, branches and debris around them.
 
 [center][img]https://i.imgur.com/H0fVJsP.gif[/img]
-[i]A crater on Solstheim. The red glow that stays is a heart stone.[/i]
+[i]A volcanic stone crater on Solstheim.[/i]
 
 [img]https://i.imgur.com/brywfcS.gif[/img]
 [i]Helgen.[/i]
 
 [img]https://i.imgur.com/QFdVesv.gif[/img]
-[i]A burnt farm in the Rift.[/i][/center]
+[i]A burnt house in the Rift.[/i][/center]
 
 Campfires, torches and hearths are left alone, along with the burnt wood inside them, since someone is looking after those. Heart stones keep their glow too.
 
@@ -49,6 +49,7 @@ The settings are in [b]Data\SKSE\Plugins\PutOutThoseEmbers.ini[/b] (in MO2, righ
 [*]Nothing in the world is edited, so there are no conflicts with mods that change Helgen or Solstheim.[/*]
 [*]If another mod places the game's own burnt wood and rubble somewhere, that goes cold too.[/*]
 [*]Compatible with [url=https://www.nexusmods.com/skyrimspecialedition/mods/141576]Put Out The Fires[/url], no patch needed. The Solstheim craters it lets you put out by hand also go cold on their own.[/*]
+[*]Compatible with [url=https://www.nexusmods.com/skyrimspecialedition/mods/197200]Dousing Off - Fires and Braziers Extinguished by Day[/url], no patch needed.[/*]
 [*]On an existing save, the count for each place starts the first time you visit it with the mod installed.[/*]
 [*]If you uninstall it, everything burns again as before, and nothing is left behind in the world.[/*]
 [/list]
